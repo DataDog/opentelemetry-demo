@@ -12,7 +12,7 @@
   "dependencies": {
     "@expo/vector-icons": "^15.0.3",
     "@opentelemetry/api": "^1.9.1",
-    "@opentelemetry/core": "^2.7.0",
+    "@opentelemetry/core": "^2.9.0",
     "@opentelemetry/exporter-trace-otlp-http": "^0.215.0",
     "@opentelemetry/instrumentation": "^0.215.0",
     "@opentelemetry/instrumentation-fetch": "^0.215.0",
@@ -59,6 +59,9 @@
     "postcss": "8.5.14",
     "xcode": {
       "uuid": "14.0.0"
+    },
+    "react-native": {
+      "js-yaml": "^3.15.0"
     }
   }
 }
