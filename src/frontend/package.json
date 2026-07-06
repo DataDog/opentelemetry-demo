@@ -20,7 +20,7 @@
     "@opentelemetry/auto-instrumentations-node": "0.76.0",
     "@opentelemetry/auto-instrumentations-web": "0.63.0",
     "@opentelemetry/context-zone": "2.7.1",
-    "@opentelemetry/core": "2.7.1",
+    "@opentelemetry/core": "2.9.0",
     "@opentelemetry/exporter-metrics-otlp-grpc": "0.218.0",
     "@opentelemetry/exporter-trace-otlp-grpc": "0.218.0",
     "@opentelemetry/exporter-trace-otlp-http": "0.218.0",
@@ -66,6 +66,9 @@
   "overrides": {
     "@cypress/request": "4.0.0",
     "postcss": "8.5.14",
-    "qs": "6.15.2"
+    "qs": "6.15.2",
+    "cypress": {
+      "form-data": "^4.0.6"
+    }
   }
 }
