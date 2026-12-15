@@ -3,5 +3,14 @@
   "private": true,
   "devDependencies": {
     "markdownlint-cli": "^0.48.0"
+  },
+  "overrides": {
+    "markdownlint-cli": {
+      "js-yaml": "^4.3.2",
+      "markdown-it": {
+        ".": "^14.3.3"
+      },
+      "smol-toml": "^1.9.1"
+    }
   }
 }
